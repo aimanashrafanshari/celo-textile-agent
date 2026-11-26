@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.pem
+**/.wallets/*.json
+celo_mainnet.json
