@@ -1,0 +1,13 @@
+{
+  "name": "celo-textile-agent",
+  "version": "1.0.0",
+  "description": "Celo agent: receives USD₮, converts via Textile FX, pays recipient in local stablecoin",
+  "main": "src/index.js",
+  "scripts": {
+    "claim": "node scripts/claim_faucet.js",
+    "test": "node scripts/test.js"
+  },
+  "dependencies": {
+    "ethers": "^6.17.0"
+  }
+}
